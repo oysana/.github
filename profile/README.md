@@ -15,10 +15,16 @@
 
 ## Projects
 
-| | |
-| --- | --- |
-| [![AiPay](https://raw.githubusercontent.com/oysana/.github/main/profile/assets/aipay.png)](https://oysana.com/en/work/aipay)<br>**AiPay.** Design of a dashboard for Kaspi payments. | [![OyMessage](https://raw.githubusercontent.com/oysana/.github/main/profile/assets/oymessage.png)](https://oysana.com/en/work/oymessage)<br>**OyMessage.** One chat for all your AI agents. A prototype. |
-| [![MIS Pro](https://raw.githubusercontent.com/oysana/.github/main/profile/assets/mispro.png)](https://oysana.com/en/work/mispro)<br>**MIS Pro.** Helps a clinic prepare for accreditation. A demo. | [![OyVoice](https://raw.githubusercontent.com/oysana/.github/main/profile/assets/oyvoice.png)](https://oysana.com/en/work/oyvoice)<br>**OyVoice.** Voice typing for Linux. In closed beta. |
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://oysana.com/en/work/aipay"><img src="https://raw.githubusercontent.com/oysana/.github/main/profile/assets/aipay.png" alt="AiPay"></a><br><b>AiPay.</b> Design of a dashboard for Kaspi payments.</td>
+    <td width="50%" valign="top"><a href="https://oysana.com/en/work/oymessage"><img src="https://raw.githubusercontent.com/oysana/.github/main/profile/assets/oymessage.png" alt="OyMessage"></a><br><b>OyMessage.</b> One chat for all your AI agents. A prototype.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://oysana.com/en/work/mispro"><img src="https://raw.githubusercontent.com/oysana/.github/main/profile/assets/mispro.png" alt="MIS Pro"></a><br><b>MIS Pro.</b> Helps a clinic prepare for accreditation. A demo.</td>
+    <td width="50%" valign="top"><a href="https://oysana.com/en/work/oyvoice"><img src="https://raw.githubusercontent.com/oysana/.github/main/profile/assets/oyvoice.png" alt="OyVoice"></a><br><b>OyVoice.</b> Voice typing for Linux. In closed beta.</td>
+  </tr>
+</table>
 
 [All projects](https://oysana.com/en/work)
 
