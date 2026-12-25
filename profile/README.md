@@ -1,12 +1,31 @@
-# OySana
+<a href="https://oysana.com/en">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oysana/.github/main/profile/assets/org-dark.png">
+    <img src="https://raw.githubusercontent.com/oysana/.github/main/profile/assets/org-light.png" alt="OySana. A product studio in Astana. We design and build software for companies, and hand the boring work to AI." width="100%">
+  </picture>
+</a>
 
-We are a product studio in Astana. We build web apps, AI agents and automation.
+**[Website](https://oysana.com/en)** · [По-русски](https://oysana.com) · [Write to us](https://oysana.com/en/contact) · [X](https://x.com/oysanastudio)
 
-- [Web apps](https://oysana-web.vercel.app/en/web-apps): dashboards, maps and reports instead of spreadsheets and chats.
-- [AI agents](https://oysana-web.vercel.app/en/ai-agents): they answer from your documents, and a person approves the important step.
-- [Automation](https://oysana-web.vercel.app/en/automation): data moves between your tools by itself.
+## What we make
 
-[See our projects](https://oysana-web.vercel.app/en) · [По-русски](https://oysana-web.vercel.app) · [X](https://x.com/oysanastudio)
+- [Web apps](https://oysana.com/en/web-apps): one app instead of spreadsheets and chats.
+- [AI agents](https://oysana.com/en/ai-agents): they answer from your documents, and a person approves the important step.
+- [Automation](https://oysana.com/en/automation): data moves between your tools by itself.
+
+## Projects
+
+| | |
+| --- | --- |
+| [![AiPay](https://raw.githubusercontent.com/oysana/.github/main/profile/assets/aipay.png)](https://oysana.com/en/work/aipay)<br>**AiPay.** Design of a dashboard for Kaspi payments. | [![OyMessage](https://raw.githubusercontent.com/oysana/.github/main/profile/assets/oymessage.png)](https://oysana.com/en/work/oymessage)<br>**OyMessage.** One chat for all your AI agents. A prototype. |
+| [![MIS Pro](https://raw.githubusercontent.com/oysana/.github/main/profile/assets/mispro.png)](https://oysana.com/en/work/mispro)<br>**MIS Pro.** Helps a clinic prepare for accreditation. A demo. | [![OyVoice](https://raw.githubusercontent.com/oysana/.github/main/profile/assets/oyvoice.png)](https://oysana.com/en/work/oyvoice)<br>**OyVoice.** Voice typing for Linux. In closed beta. |
+
+[All projects](https://oysana.com/en/work)
+
+## People
+
+- [Yusuf Kabiden](https://github.com/yqecea), design engineer and AI engineer
+- [Anuar Kabiden](https://github.com/qazmaster), AI engineer, back end and product management
 
 ## Open source
 
