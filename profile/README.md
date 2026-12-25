@@ -1,8 +1,10 @@
 # OySana
 
-We are a small studio in Astana. We make websites, web apps and AI tools.
+We are a product studio in Astana. We build web apps, AI agents and automation.
 
-We learn what you need, design the interface and write the code.
+- [Web apps](https://oysana-web.vercel.app/en/web-apps): dashboards, maps and reports instead of spreadsheets and chats.
+- [AI agents](https://oysana-web.vercel.app/en/ai-agents): they answer from your documents, and a person approves the important step.
+- [Automation](https://oysana-web.vercel.app/en/automation): data moves between your tools by itself.
 
 [See our projects](https://oysana-web.vercel.app/en) · [По-русски](https://oysana-web.vercel.app) · [X](https://x.com/oysanastudio)
 
